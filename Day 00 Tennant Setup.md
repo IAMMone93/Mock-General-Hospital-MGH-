@@ -1,4 +1,4 @@
-# Day 00 — Microsoft Entra ID Tenant Setup & Foundational Identity Infrastructure
+# Day 00 Microsoft Entra ID Tenant Setup & Foundational Identity Infrastructure
 
 ## Project Overview
 
@@ -30,6 +30,8 @@ The objective of Day 00 was to establish foundational identity infrastructure fo
 
 ## 2. Technical Environment
 
+
+
 - **Organization:** Mone General Hospital (MGH)
 - **Industry:** Healthcare
 - **Environment:** Simulated Enterprise Environment
@@ -47,6 +49,8 @@ The objective of Day 00 was to establish foundational identity infrastructure fo
 ---
 
 ## 3. Implementation Process
+
+
 
 ### Step 1 — Microsoft Entra ID Tenant Configuration
 
@@ -78,7 +82,7 @@ Liam Frank remained a standard user without administrative directory permissions
 
 This configuration introduced the Principle of Least Privilege (PoLP) and Separation of Duties (SoD) through distinct administrative responsibilities.
 
-### Step 4 — Microsoft Entra ID P2 Licensing
+### Step 4 Microsoft Entra ID P2 Licensing
 
 I established Microsoft Entra ID P2 trial licensing within the MGH tenant and assigned licenses to designated lab identities.
 
@@ -86,7 +90,8 @@ I verified license availability and assignment to ensure the environment could s
 
 This established the licensing prerequisites for subsequent configurations involving Conditional Access, Privileged Identity Management (PIM), and Access Reviews.
 
-### Step 5 — Azure Subscription Transfer and Configuration
+### Step 5 
+Azure Subscription Transfer and Configuration
 
 I transferred my existing Azure subscription, IAM Admin, from the original Microsoft Entra directory into the MGH tenant.
 
